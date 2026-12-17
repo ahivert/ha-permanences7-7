@@ -1,0 +1,64 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Centres Médicaux 7/7",
+        "description": "Choose the medical centre to follow.",
+        "data": {
+          "centre_id": "Centre"
+        },
+        "data_description": {
+          "centre_id": "The centre whose waiting queue is tracked."
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Cannot reach the Centres Médicaux 7/7 service. Try again later."
+    },
+    "abort": {
+      "already_configured": "This centre is already configured.",
+      "cannot_connect": "Cannot reach the Centres Médicaux 7/7 service. Try again later."
+    }
+  },
+  "entity": {
+    "text": {
+      "my_ticket": {
+        "name": "My ticket"
+      }
+    },
+    "sensor": {
+      "waiting": {
+        "name": "Patients waiting"
+      },
+      "doctors": {
+        "name": "Doctors"
+      },
+      "in_consultation": {
+        "name": "In consultation"
+      },
+      "site_estimated_time": {
+        "name": "Site estimated time"
+      },
+      "ticket_status": {
+        "name": "Ticket status",
+        "state": {
+          "none": "No ticket",
+          "waiting": "Waiting",
+          "in_consultation": "In consultation",
+          "not_found": "Not found"
+        }
+      },
+      "people_ahead": {
+        "name": "People ahead"
+      },
+      "estimated_call_time": {
+        "name": "Estimated call time"
+      }
+    }
+  },
+  "exceptions": {
+    "update_failed": {
+      "message": "Cannot fetch the centre from the Centres Médicaux 7/7 service."
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Centres Médicaux 7/7",
+        "description": "Choisissez le centre médical à suivre.",
+        "data": {
+          "centre_id": "Centre"
+        },
+        "data_description": {
+          "centre_id": "Le centre dont la file d'attente est suivie."
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Impossible de joindre le service Centres Médicaux 7/7. Réessayez plus tard."
+    },
+    "abort": {
+      "already_configured": "Ce centre est déjà configuré.",
+      "cannot_connect": "Impossible de joindre le service Centres Médicaux 7/7. Réessayez plus tard."
+    }
+  },
+  "entity": {
+    "text": {
+      "my_ticket": {
+        "name": "Mon ticket"
+      }
+    },
+    "sensor": {
+      "waiting": {
+        "name": "Patients en attente"
+      },
+      "doctors": {
+        "name": "Médecins"
+      },
+      "in_consultation": {
+        "name": "En consultation"
+      },
+      "site_estimated_time": {
+        "name": "Passage estimé (site)"
+      },
+      "ticket_status": {
+        "name": "Statut du ticket",
+        "state": {
+          "none": "Aucun",
+          "waiting": "En attente",
+          "in_consultation": "En consultation",
+          "not_found": "Introuvable"
+        }
+      },
+      "people_ahead": {
+        "name": "Personnes devant moi"
+      },
+      "estimated_call_time": {
+        "name": "Passage estimé"
+      }
+    }
+  },
+  "exceptions": {
+    "update_failed": {
+      "message": "Impossible de récupérer la file d'attente du centre."
+    }
+  }
+}

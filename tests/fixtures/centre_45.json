@@ -1,0 +1,30 @@
+{
+  "code": "200",
+  "data": {
+    "id": "45",
+    "nom": "RENNES - CHAMPEAUX",
+    "adresse": "4 Rue Jules Maillard de la Gournerie",
+    "code_postal": "35000",
+    "ville": "RENNES",
+    "telephone": "02.19.00.27.60",
+    "fax": "",
+    "latitude": "48.1158216",
+    "longitude": "-1.7169429",
+    "enAttente": "19",
+    "tempsAttenteEstime": "18h49",
+    "fermetures": "",
+    "nb_medecin_co": "2",
+    "listeattente": [
+      {
+        "nom_medecin": "DOCTOR A",
+        "en_cours": "S62",
+        "attente": "S64;S65;S66;S67;S68;S69;S70;S71;S72;S73;S74;S75;S76;S77;S78;S79;S80;S1;"
+      },
+      {
+        "nom_medecin": "DOCTOR B",
+        "en_cours": "S63",
+        "attente": "S64;S65;S66;S67;S68;GM16;S69;S70;S71;S72;S73;S74;S75;S76;S77;S78;S79;S80;S1;"
+      }
+    ]
+  }
+}

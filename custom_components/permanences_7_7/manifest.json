@@ -1,0 +1,13 @@
+{
+  "domain": "permanences_7_7",
+  "name": "Centres Médicaux 7/7 (unofficial)",
+  "codeowners": ["@ahivert"],
+  "config_flow": true,
+  "documentation": "https://github.com/ahivert/ha-permanences7-7",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/ahivert/ha-permanences7-7/issues",
+  "loggers": ["custom_components.permanences_7_7"],
+  "requirements": [],
+  "version": "0.1.0"
+}

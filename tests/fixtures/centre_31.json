@@ -1,0 +1,35 @@
+{
+  "code": "200",
+  "data": {
+    "id": "31",
+    "nom": "CHANTEPIE",
+    "adresse": "14 AVENUE CHARLES DE GAULLE",
+    "code_postal": "35135 ",
+    "ville": "CHANTEPIE",
+    "telephone": "02.19.00.15.90",
+    "fax": "",
+    "latitude": "48.08280568147244",
+    "longitude": "-1.6044146831039077",
+    "enAttente": "27",
+    "tempsAttenteEstime": "N/A",
+    "fermetures": "",
+    "nb_medecin_co": "0",
+    "listeattente": [
+      {
+        "nom_medecin": "DOCTOR A",
+        "en_cours": "S23",
+        "attente": "S27;S28;S29;S30;S31;S32;S33;S34;S35;S36;S37;S38;S39;S40;S41;S42;S43;S44;S45;S46;S47;S48;S49;C50;J51;J52;R53;"
+      },
+      {
+        "nom_medecin": "DOCTOR B",
+        "en_cours": "S24",
+        "attente": "S27;S28;S29;S30;S31;S32;S33;S34;S35;S36;S37;S38;S39;S40;S41;S42;S43;S44;S45;S46;S47;S48;S49;C50;J51;J52;R53;"
+      },
+      {
+        "nom_medecin": "DOCTOR C",
+        "en_cours": "S26",
+        "attente": "S27;S28;S29;S30;S31;S32;S33;S34;S35;S36;S37;S38;S39;S40;S41;S42;S43;S44;S45;S46;S47;S48;S49;C50;J51;J52;R53;"
+      }
+    ]
+  }
+}

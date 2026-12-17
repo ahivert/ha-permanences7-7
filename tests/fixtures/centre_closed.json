@@ -1,0 +1,19 @@
+{
+  "code": "200",
+  "data": {
+    "id": "31",
+    "nom": "CHANTEPIE",
+    "adresse": "14 AVENUE CHARLES DE GAULLE",
+    "code_postal": "35135 ",
+    "ville": "CHANTEPIE",
+    "telephone": "02.19.00.15.90",
+    "fax": "",
+    "latitude": "48.08280568147244",
+    "longitude": "-1.6044146831039077",
+    "enAttente": "0",
+    "tempsAttenteEstime": "N/A",
+    "fermetures": "",
+    "nb_medecin_co": "0",
+    "listeattente": []
+  }
+}

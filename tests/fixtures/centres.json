@@ -1,0 +1,69 @@
+{
+  "code": "200",
+  "data": [
+    {
+      "id": "31",
+      "nom": "CHANTEPIE",
+      "adresse": "14 AVENUE CHARLES DE GAULLE",
+      "code_postal": "35135 ",
+      "ville": "CHANTEPIE",
+      "telephone": "02.19.00.15.90",
+      "fax": "",
+      "latitude": "48.08280568147244",
+      "longitude": "-1.6044146831039077",
+      "enAttente": "25",
+      "tempsAttenteEstime": "N/A",
+      "fermetures": "",
+      "nb_medecin_co": "1",
+      "doctolib": false
+    },
+    {
+      "id": "45",
+      "nom": "RENNES - CHAMPEAUX",
+      "adresse": "4 Rue Jules Maillard de la Gournerie",
+      "code_postal": "35000",
+      "ville": "RENNES",
+      "telephone": "02.19.00.27.60",
+      "fax": "",
+      "latitude": "48.1158216",
+      "longitude": "-1.7169429",
+      "enAttente": "20",
+      "tempsAttenteEstime": "18h33",
+      "fermetures": "",
+      "nb_medecin_co": "2",
+      "doctolib": true
+    },
+    {
+      "id": "1",
+      "nom": "LA DESTROUSSE",
+      "adresse": "Bâtiment C - Le Merlançon , Z.A.C La Verrerie",
+      "code_postal": "13112",
+      "ville": "LA DESTROUSSE",
+      "telephone": "04.42.72.61.14",
+      "fax": "04.42.82.77.36",
+      "latitude": "43.37521865261432",
+      "longitude": "5.607223175003302",
+      "enAttente": "17",
+      "tempsAttenteEstime": "19h36",
+      "fermetures": "",
+      "nb_medecin_co": "1",
+      "doctolib": false
+    },
+    {
+      "id": "99",
+      "nom": "CENTRE TEST Dév",
+      "adresse": "14 AVENUE CHARLES DE GAULLE",
+      "code_postal": "00000",
+      "ville": "TEST",
+      "telephone": "02.19.00.15.90",
+      "fax": "",
+      "latitude": "48.08280568147244",
+      "longitude": "-1.6044146831039077",
+      "enAttente": "25",
+      "tempsAttenteEstime": "N/A",
+      "fermetures": "",
+      "nb_medecin_co": "1",
+      "doctolib": false
+    }
+  ]
+}

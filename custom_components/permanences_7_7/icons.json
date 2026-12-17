@@ -1,0 +1,16 @@
+{
+  "entity": {
+    "sensor": {
+      "waiting": { "default": "mdi:account-group" },
+      "doctors": { "default": "mdi:doctor" },
+      "in_consultation": { "default": "mdi:stethoscope" },
+      "site_estimated_time": { "default": "mdi:clock-alert-outline" },
+      "ticket_status": { "default": "mdi:list-status" },
+      "people_ahead": { "default": "mdi:account-multiple-outline" },
+      "estimated_call_time": { "default": "mdi:clock-outline" }
+    },
+    "text": {
+      "my_ticket": { "default": "mdi:ticket-confirmation" }
+    }
+  }
+}

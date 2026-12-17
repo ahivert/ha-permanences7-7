@@ -1,0 +1,30 @@
+{
+  "code": "200",
+  "data": {
+    "id": "1",
+    "nom": "LA DESTROUSSE",
+    "adresse": "Bâtiment C - Le Merlançon , Z.A.C La Verrerie",
+    "code_postal": "13112",
+    "ville": "LA DESTROUSSE",
+    "telephone": "04.42.72.61.14",
+    "fax": "04.42.82.77.36",
+    "latitude": "43.37521865261432",
+    "longitude": "5.607223175003302",
+    "enAttente": "17",
+    "tempsAttenteEstime": "19h36",
+    "fermetures": "",
+    "nb_medecin_co": "1",
+    "listeattente": [
+      {
+        "nom_medecin": "DOCTOR A",
+        "en_cours": "SLM18",
+        "attente": "S54;SLM19;SLM20;SLM21;S55;S56;S57;SLM22;S58;S59;S60;S61;S62;S63;"
+      },
+      {
+        "nom_medecin": "DOCTOR B",
+        "en_cours": "GF14",
+        "attente": "S54;GF15;S55;S56;S57;S58;GF16;S59;GF17;S60;S61;S62;S63;"
+      }
+    ]
+  }
+}
